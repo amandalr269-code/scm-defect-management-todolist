@@ -1,0 +1,133 @@
+
+/* Pengaturan dasar halaman */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 30px 15px;
+    color: #1e293b;
+}
+
+/* Container utama */
+.container {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Bagian header */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Form input tugas */
+.form-tugas {
+    display: flex;
+    gap: 10px;
+}
+
+.form-tugas input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Tombol tambah */
+button {
+    padding: 12px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Bagian daftar tugas */
+.daftar-container {
+    margin-top: 30px;
+}
+
+.daftar-container h2 {
+    font-size: 20px;
+}
+
+/* Item tugas */
+#daftarTugas {
+    list-style: none;
+    padding: 0;
+}
+
+#daftarTugas li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 12px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+}
+
+#daftarTugas li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Tugas yang sudah selesai */
+.selesai {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* Tombol hapus */
+.btn-hapus {
+    background-color: #dc2626;
+    padding: 8px 12px;
+}
+
+.btn-hapus:hover {
+    background-color: #b91c1c;
+}
+
+/* Pesan ketika daftar kosong */
+#pesanKosong {
+    color: #94a3b8;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 480px) {
+    .form-tugas {
+        flex-direction: column;
+    }
+
+    .form-tugas button {
+        width: 100%;
+    }
+}
